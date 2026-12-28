@@ -35,6 +35,15 @@ test("PM Vishwakarma is never a clean match while registration may be closed; NH
   assert.equal(find(r, "nabard").status === "match", false, "NABARD has no current guideline read");
 });
 
+// Review: SETUP read "Matches" on two answers from a news report and an undated column, though DOST names priority
+// sectors and other requirements this tool cannot check. Like NABARD, it must stay "Confirm first".
+test("DOST SETUP is never a clean match: no official SETUP 4.0 guideline was read", () => {
+  const x = find(run({ country: "PH", applicant: "indivReg", phReg: "yes", dostOwe: "no", needs: [] }), "setup");
+  assert.equal(x.status, "confirm");
+  assert.ok(x.checks.some((c) => c.ok === null && /No official SETUP/.test(c.text) && /priority sector/.test(c.text)));
+  assert.match(run({ country: "PH", applicant: "indivReg", phReg: "yes", dostOwe: "no", needs: [] }).summary.text, /^0 match/);
+});
+
 // Risk 2: an unanswered condition read as a pass.
 test("a blank form gives no match anywhere, in either country", () => {
   for (const country of ["IN", "PH"]) {

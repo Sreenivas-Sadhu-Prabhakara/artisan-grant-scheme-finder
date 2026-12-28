@@ -208,6 +208,7 @@
       "SETUP is for enterprises: ask the PSTO which registration they need before you apply."));
     c.push(p.dostOwe === "no" ? chk(true, "Nothing unsettled with DOST.") : chk(null, (p.dostOwe === "yes" ? "You have something unsettled with DOST. " : "") +
       "A report says applicants must have no unsettled accountabilities with DOST offices and agencies. Ask the PSTO."));
+    c.push(chk(null, "No official SETUP 4.0 guideline was read. DOST's own orientation names priority sectors and application requirements that this tool does not check, and reports differ on ownership, size and years in operation. Ask the PSTO which conditions apply to you."));
     return { checks: c, uses: ["setupMax", "setupYears"],
       benefits: [{ kind: "refundable", amount: P.setupMax, text: "Up to " + php(P.setupMax) + ", paid back over " + P.setupYears + " years without interest, repayments starting after the first year. You must repay it: it is not a grant." },
         { kind: "inkind", text: "Help with product standards, testing and technical advice." }] };

@@ -79,7 +79,8 @@ Then open <http://localhost:8137/>. Tests (Node 20 or later): `node --test`.
 
 - **It does not make anyone eligible.** "Matches" means every condition the tool can check from your answers is met. The
   office decides. Most cards end at "Confirm first", on purpose: whether PM Vishwakarma still registers, whether NHDP and
-  CHCDS continue under a new name, and what NABARD has open this year cannot be read from any answer.
+  CHCDS continue under a new name, what NABARD has open this year, and which conditions DOST applies to SETUP (no official
+  SETUP 4.0 guideline was read) cannot be read from any answer.
 - **Deadlines.** None of these schemes publishes a standing closing date. The tool says so instead of inventing one. The
   only dated deadline is a passed regional SSF call.
 - **Amounts are the published figures**, multiplied out exactly in whole paise (₹500 × days, ₹1 × 100 transactions). No
