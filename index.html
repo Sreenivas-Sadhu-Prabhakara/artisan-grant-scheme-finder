@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'">
+  <title>Artisan grant and scheme finder · Open MSME</title>
+  <meta name="description" content="Answer a few questions about your craft, where you work, who is applying and what you need, and see which artisan schemes in India and the Philippines fit, with the rule behind every verdict, what each one gives, its deadline and how to apply.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Artisan grant and scheme finder · Open MSME">
+  <meta property="og:description" content="Which artisan schemes fit you, what they give, and how to apply, for India and the Philippines.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/accent.css">
+  <link rel="stylesheet" href="assets/tool.css">
+  <script src="assets/theme-init.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">
+        <span class="dot"></span><b>Open MSME</b><span class="tag">artisan schemes</span>
+      </a>
+      <span class="sp"></span>
+      <a class="home" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a>
+      <button class="themer" data-themer type="button">Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Crafts · India &amp; Philippines</div>
+        <h1>Artisan grant and scheme finder</h1>
+        <p class="lede">Answer a few questions about your craft, where you work, who is applying and what you need. See which schemes fit, the rule behind every verdict, what each one gives, its deadline, and how to apply.</p>
+        <div class="who">
+          <span class="pill">Artisans, SHGs, cooperatives</span>
+          <span class="pill reg">PM Vishwakarma · DC Handicrafts · NABARD (IN)</span>
+          <span class="pill reg">DOST SETUP · DTI SSF (PH)</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note">Terms last checked against the sources on <b id="checked-on">29 Dec 2026</b>. Schemes change, and several here are between versions: ask the office named on each card before you spend money or time on the strength of this page. Your answers stay in this browser on this device.</div>
+
+      <div class="cols calc">
+        <section class="card" aria-labelledby="in-h">
+          <h2 id="in-h">About you</h2>
+          <div class="field">
+            <span class="lbl" id="cty-l">Where you work</span>
+            <div class="seg" role="group" aria-labelledby="cty-l">
+              <button type="button" data-country="IN" aria-pressed="true">India</button>
+              <button type="button" data-country="PH" aria-pressed="false">Philippines</button>
+            </div>
+          </div>
+
+          <div class="field"><label for="applicant">Who is applying</label>
+            <select id="applicant">
+              <option value="">Not answered</option>
+              <option value="indiv">One artisan, no registered business</option>
+              <option value="indivReg">One artisan with a registered business (Udyam, or DTI business name)</option>
+              <option value="group">A self-help group or informal group</option>
+              <option value="coop">A cooperative, association or producer organisation</option>
+              <option value="company">A company or one-person corporation</option>
+            </select></div>
+
+          <fieldset class="grp needs">
+            <legend>What you need <span class="hint">tick any; this only orders the list</span></legend>
+            <div class="ticks" id="needs"></div>
+          </fieldset>
+
+          <div id="form-IN">
+            <fieldset class="grp">
+              <legend>Your craft and place</legend>
+              <div class="field"><label for="craft">Your craft</label>
+                <select id="craft"><option value="">Not answered</option></select></div>
+              <div class="row2">
+                <div class="field"><label for="area">You work in</label>
+                  <select id="area"><option value="">Not answered</option><option value="rural">A village (rural area)</option><option value="urban">A town or city</option></select></div>
+                <div class="field"><label for="pehchan">Pehchan artisan ID card</label>
+                  <select id="pehchan"><option value="">Not answered</option><option value="yes">I have one</option><option value="no">I don't have one</option></select></div>
+              </div>
+              <div class="field"><label for="udyamClass">Udyam registration <span class="hint">as on your certificate</span></label>
+                <select id="udyamClass"><option value="">Not answered</option><option value="none">Not registered</option><option value="micro">Micro</option><option value="small">Small</option><option value="medium">Medium</option></select>
+                <p class="fine">Since 1 April 2025: micro up to ₹2.5 crore investment and ₹10 crore turnover; small up to ₹25 crore and ₹100 crore; medium up to ₹125 crore and ₹500 crore. Both limits apply, and export sales are left out of turnover. Registration is free, only at udyamregistration.gov.in.</p></div>
+            </fieldset>
+
+            <fieldset class="grp">
+              <legend>For PM Vishwakarma</legend>
+              <div class="row2">
+                <div class="field"><label for="age18">Your age</label>
+                  <select id="age18"><option value="">Not answered</option><option value="yes">18 or older</option><option value="no">Under 18</option></select></div>
+                <div class="field"><label for="familyReg">Anyone in your family already registered?</label>
+                  <select id="familyReg"><option value="">Not answered</option><option value="no">No</option><option value="yes">Yes (husband, wife or unmarried child)</option></select></div>
+              </div>
+              <div class="row2">
+                <div class="field"><label for="govt">You or family in government service?</label>
+                  <select id="govt"><option value="">Not answered</option><option value="no">No</option><option value="yes">Yes</option></select></div>
+                <div class="field"><label for="creditLoan">PMEGP, PM SVANidhi or Mudra loan in the past 5 years?</label>
+                  <select id="creditLoan"><option value="">Not answered</option><option value="no">No</option><option value="yes">Yes</option></select></div>
+              </div>
+            </fieldset>
+
+            <fieldset class="grp">
+              <legend>If you export</legend>
+              <div class="row2">
+                <div class="field"><label for="iec">Importer Exporter Code (IEC)</label>
+                  <select id="iec"><option value="">Not answered</option><option value="yes">I hold a valid IEC</option><option value="no">No IEC</option></select></div>
+                <div class="field"><label for="epcMonths">Months as a member of EPCH or another export council <span class="hint">0 if none</span></label>
+                  <input type="text" id="epcMonths" inputmode="numeric" autocomplete="off" placeholder="e.g. 4" aria-describedby="e-epcMonths"><p class="fine err" id="e-epcMonths"></p></div>
+              </div>
+            </fieldset>
+          </div>
+
+          <div id="form-PH" hidden>
+            <fieldset class="grp">
+              <legend>Your business</legend>
+              <p class="fine">In the Philippines the schemes here do not depend on your craft, so it is not asked.</p>
+              <div class="row2">
+                <div class="field"><label for="phReg">Business registered (DTI, SEC or CDA)?</label>
+                  <select id="phReg"><option value="">Not answered</option><option value="yes">Yes</option><option value="no">Not yet</option></select></div>
+                <div class="field"><label for="dostOwe">Anything unsettled with DOST (an earlier project or refund)?</label>
+                  <select id="dostOwe"><option value="">Not answered</option><option value="no">No</option><option value="yes">Yes</option></select></div>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="btnrow">
+            <button class="btn ghost" id="print" type="button">Print / Save PDF</button>
+            <button class="btn ghost" id="clear" type="button">Clear my answers</button>
+          </div>
+          <p class="fine" id="saved" aria-live="polite"></p>
+        </section>
+
+        <section class="card" aria-labelledby="res-h">
+          <h2 id="res-h">Schemes for you</h2>
+          <div id="banner" aria-live="polite"></div>
+          <p class="sum" id="summary" aria-live="polite"></p>
+          <p class="fine legend">✓ met · ✗ not met · ? you must confirm. "Matches" means every condition this tool can check is met, not that the agency will approve you. This is a short list: a scheme not shown is not ruled out. State and district schemes, and bank loans such as PMEGP and Mudra, are not in it.</p>
+          <div id="results"></div>
+        </section>
+      </div>
+
+      <section class="card params" aria-labelledby="par-h">
+        <h2 id="par-h">Figures used</h2>
+        <p class="fine">Each figure comes from the source named under it. If the rule changes, type the new figure: the cards then say they use your figure. Figures marked "check current rules" come from a news report, not an official notice.</p>
+        <div id="params"></div>
+        <div class="btnrow"><button class="btn ghost" id="reset-params" type="button">Put back the sourced figures</button></div>
+      </section>
+
+      <section class="prose">
+        <h2>How it works</h2>
+        <p>For each scheme the tool lists the conditions it can check from your answers. A condition is met (✓), not met (✗), or unknown (?) when only the agency can say: whether registration is still open, whether a programme continues under a new name, whether your craft counts. One ✗ means <b>Does not match</b>; otherwise one ? means <b>Confirm first</b>. Only when every checked condition is met does it say <b>Matches</b>. A card marked <b>Step, not a grant</b> is something other schemes ask for, such as a Pehchan card or Udyam registration.</p>
+        <p>Every benefit line says what kind it is. <b>Loan</b> and <b>Refundable</b> mean you pay the money back: PM Vishwakarma's two loans and DOST SETUP are not grants. <b>In kind</b> means a stall, a facility, a toolkit or travel paid for, not cash in your hand.</p>
+        <p><b>Two programmes are between versions.</b> PM Vishwakarma reached its 30 lakh registration target in September 2025, and the portal does not say whether new registrations are taken. The handicraft programmes NHDP and CHCDS were approved to 2025-26, and the Union Budget 2026-27 announced a National Handloom and Handicraft Programme to integrate existing schemes. These cards therefore always ask you to confirm.</p>
+        <p><b>Closed:</b> the Market Access Initiative (replaced by Market Access Support), Transport and Marketing Assistance (foreclosed in 2022) and GREAT Women Project 2 (ended in 2022) are shown so you do not apply to them.</p>
+
+        <details class="assumptions">
+          <summary>Worked example (a made-up potter)</summary>
+          <p>Meena, a made-up potter in a village in India, aged 34, works alone with no registered business. No one in her family is registered for PM Vishwakarma or works for the government, and she has taken no PMEGP, PM SVANidhi or Mudra loan. She wants tools and training.</p>
+          <p><b>PM Vishwakarma</b> comes first, as <b>Confirm first</b>: every condition she answered is met, but the tool cannot know whether registrations are still taken. Its stipend line reads ₹500 × 5 = ₹2,500 to ₹500 × 7 = ₹3,500 for basic training, and ₹500 × 15 = ₹7,500 more for advanced training. The toolkit is up to ₹15,000; the two loans of ₹1,00,000 and ₹2,00,000 at 5% are marked <b>Loan</b>; the digital incentive is at most ₹1 × 100 = ₹100 a month.</p>
+          <p>With no Pehchan card yet, the NHDP training and toolkit card asks her to get one first, and the <b>Pehchan card</b> shows as a step. The <b>handloom</b> card says it does not match: it is for weavers.</p>
+        </details>
+
+        <h2>Related Open MSME tools</h2>
+        <ul>
+          <li><a href="https://sreenivas-sadhu-prabhakara.github.io/export-scheme-grant-finder/">Export Scheme &amp; Grant Finder</a>: MAS airfare, TRACE and LIFT amounts in detail.</li>
+          <li><a href="https://sreenivas-sadhu-prabhakara.github.io/udyam-loan-scheme-matcher/">Udyam Loan Scheme Matcher</a>: PMEGP, Mudra, CGTMSE and Stand-Up India loans.</li>
+          <li><a href="https://sreenivas-sadhu-prabhakara.github.io/india-artisan-formalization-navigator/">India Artisan Formalization Navigator</a>: Udyam, GST, craft marks, in order.</li>
+          <li><a href="https://sreenivas-sadhu-prabhakara.github.io/gi-tag-eligibility-filing-navigator/">GI Tag Eligibility &amp; Filing Navigator</a>: becoming an authorised user of a GI.</li>
+          <li><a href="https://sreenivas-sadhu-prabhakara.github.io/craft-fair-exhibition-application/">Craft Fair &amp; Exhibition Application Tracker</a>: keep track of the fairs you apply to.</li>
+          <li><a href="https://sreenivas-sadhu-prabhakara.github.io/living-wage-craft-pricing-calculator/">Living-Wage Craft Pricing Calculator</a>: price your work before a fair.</li>
+        </ul>
+        <div class="note">A finder to help you ask the right office the right questions. It does not make you eligible, and it does not apply for you.</div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>Open MSME · open-source tool for MSMEs in India &amp; the Philippines · MIT</span>
+      <span><a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/ui.js"></script>
+  <script src="assets/schemes.js"></script>
+  <script src="assets/finder.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

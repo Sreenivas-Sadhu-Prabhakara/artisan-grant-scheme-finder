@@ -1,0 +1,6 @@
+{
+  "name": "artisan-grant-scheme-finder",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "test": "node --test" }
+}
